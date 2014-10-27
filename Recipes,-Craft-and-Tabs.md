@@ -75,3 +75,5 @@ Recipe("wall_hay_item", {Ingredient("cutgrass", 4), Ingredient("twigs", 2) }, RE
 
 ![dress](http://img3.wikia.nocookie.net/__cb20121217112738/dont-starve-game/images/thumb/f/fc/Icon_Dress.png/48px-Icon_Dress.png) RECIPETAB.DRESS
 
+![book](http://img3.wikia.nocookie.net/__cb20130626193952/dont-starve-game/images/thumb/f/f3/Book.png/48px-Book.png) (Only available with the fifth Character, Wickerbottom , unlocked after 1280 exp)
+
