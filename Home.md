@@ -9,4 +9,4 @@ Welcome to the dontstarvemods wiki!
 
 * [Science Required] (https://github.com/Nsy/dontstarvemods/wiki/Recipes,-Prefabs,-Craft-and-Tabs#science-required)
 
-* Create a recipe mod
+###[Create a recipe mod](https://github.com/Nsy/dontstarvemods/wiki/Create-a-craft-recipe)
