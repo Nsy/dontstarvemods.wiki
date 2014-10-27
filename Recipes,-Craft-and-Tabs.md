@@ -36,7 +36,7 @@ end)
 
 ### Recipe List
 /steam/SteamApps/common/dont_starve/data/script/recipes.lua
-
+/steam/SteamApps/common/dont_starve/data/DLC0001/script/recipes.lua (for DLC)
 ```lua
 [...]
 --LIGHT
@@ -50,9 +50,6 @@ Recipe("homesign", {Ingredient("boards", 1)}, RECIPETABS.TOWN, TECH.SCIENCE_ONE,
 Recipe("wall_hay_item", {Ingredient("cutgrass", 4), Ingredient("twigs", 2) }, RECIPETABS.TOWN, TECH.SCIENCE_ONE,nil,nil,nil,4)
 [...]
 ```
-
-### DLC Recipe Class
-/steam/SteamApps/common/dont_starve/data/DLC0001/script/recipes.lua
 
 ### Tabs
 ![tools](http://img3.wikia.nocookie.net/__cb20121217112647/dont-starve-game/images/thumb/4/4d/Icon_Tools.png/48px-Icon_Tools.png) RECIPETABS.TOOLS
@@ -76,4 +73,15 @@ Recipe("wall_hay_item", {Ingredient("cutgrass", 4), Ingredient("twigs", 2) }, RE
 ![dress](http://img3.wikia.nocookie.net/__cb20121217112738/dont-starve-game/images/thumb/f/fc/Icon_Dress.png/48px-Icon_Dress.png) RECIPETAB.DRESS
 
 ![book](http://img3.wikia.nocookie.net/__cb20130626193952/dont-starve-game/images/thumb/f/f3/Book.png/48px-Book.png) (Only available with the fifth Character, Wickerbottom , unlocked after 1280 exp)
+
+### Science required
+TECH.NONE = Nothing required
+
+TECH.SCIENCE_ONE = Science Machine required ![science-machine](http://img1.wikia.nocookie.net/__cb20121216142540/dont-starve-game/images/thumb/2/25/Science_Machine.png/32px-Science_Machine.png)
+
+TECH.SCIENCE_TWO = Alchemy Engine required ![alchemy-machine](http://img3.wikia.nocookie.net/__cb20140414111513/dont-starve-game/images/thumb/7/7e/Alchemy_Engine.png/32px-Alchemy_Engine.png)
+
+TECH.MAGIC_ONE = Prestihatitator required ![prestihatitator](http://img3.wikia.nocookie.net/__cb20130717064848/dont-starve-game/images/thumb/0/09/Prestihatitator.png/32px-Prestihatitator.png)
+
+TECH.MAGIC_TWO = Shadow Manipulator required ![Shadow-Manipulator](http://img1.wikia.nocookie.net/__cb20130410072030/dont-starve-game/images/thumb/d/de/Shadow_Manipulator.png/32px-Shadow_Manipulator.png)
 
