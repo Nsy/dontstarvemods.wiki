@@ -85,3 +85,6 @@ TECH.MAGIC_ONE = Prestihatitator required ![prestihatitator](http://img3.wikia.n
 
 TECH.MAGIC_TWO = Shadow Manipulator required ![Shadow-Manipulator](http://img1.wikia.nocookie.net/__cb20130410072030/dont-starve-game/images/thumb/d/de/Shadow_Manipulator.png/32px-Shadow_Manipulator.png)
 
+### Create a recipe example
+We want to create a crafting recipe to create bunny puff ![bunny-puff](http://img1.wikia.nocookie.net/__cb20130519195903/dont-starve-game/images/e/e6/Bunny_Puff.png) with this recipe :
+1 rabbit ![rabbit](http://img4.wikia.nocookie.net/__cb20121216141613/dont-starve-game/images/f/fd/Rabbit.png) + 2 Beefalo Wool ![beefalo-wool](http://img2.wikia.nocookie.net/__cb20121215144723/dont-starve-game/images/7/7c/Beefalo_Wool.png). We will make the recipe available in the refine tab ![refine](http://img2.wikia.nocookie.net/__cb20121217112729/dont-starve-game/images/thumb/2/2f/Icon_Refine.png/48px-Icon_Refine.png) when a simple science machine is near ![science-machine](http://img1.wikia.nocookie.net/__cb20121216142540/dont-starve-game/images/thumb/2/25/Science_Machine.png/32px-Science_Machine.png).
