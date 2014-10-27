@@ -31,13 +31,13 @@ List the ingredients between braces {} with the number of ingredients needed.
 ``` lua
 Ingredients={Ingredient("beefalowool", 2), Ingredient("rabbit", 1)}
 ```
-- **tab** : We want the refine tab ![refine](http://img2.wikia.nocookie.net/__cb20121217112729/dont-starve-game/images/thumb/2/2f/Icon_Refine.png/48px-Icon_Refine.png)
-
+- **tab** : We want the refine tab ![refine](http://img2.wikia.nocookie.net/__cb20121217112729/dont-starve-game/images/thumb/2/2f/Icon_Refine.png/48px-Icon_Refine.png) 
+[See Tabs doc page](https://github.com/Nsy/dontstarvemods/wiki/Recipes,-Prefabs,-Craft-and-Tabs#tabs)
 ```lua
 tab=RECIPETAB.REFINE
 ```
 
-- **level** : We want the first science machine ![science-machine](http://img1.wikia.nocookie.net/__cb20121216142540/dont-starve-game/images/thumb/2/25/Science_Machine.png/32px-Science_Machine.png)
+- **level** : We want the first science machine ![science-machine](http://img1.wikia.nocookie.net/__cb20121216142540/dont-starve-game/images/thumb/2/25/Science_Machine.png/32px-Science_Machine.png) [See science level doc page](https://github.com/Nsy/dontstarvemods/wiki/Recipes,-Prefabs,-Craft-and-Tabs#science-required)
 
 ```lua
 level=TECH.SCIENCE_ONE
