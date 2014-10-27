@@ -1,5 +1,7 @@
 Welcome to the dontstarvemods wiki!
 
+Recipes, Prefabs
+
 - install mod from steam workshop
 - install mod manually
 - Mod API Updates
