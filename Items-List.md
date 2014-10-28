@@ -82,78 +82,78 @@
 ### Foods
 | Picture | Name | Identifier |
 | --- | --- | --- |
-|| Bacon & Eggs | `baconeggs` |
-|| Berries | `berries` |
-|| Blue Cap | `blue_cap` |,
-|| Braised Eggplant | `eggplant_cooked` |
-|| Buttefly Muffin | `butterflymuffin` |
-|| Buttefly Wings | `butterflywings` |
-|| Butter | `butter` |
-|| Carrot | `carrot` |
-|| Cooked Dragon Fruit | `dragonfruit_cooked` |
-|| Cooked Durian | `durian_cooked` |
-|| Cooked Fish | `fish_cooked` |
-|| Cooked Froglegs | `froglegs_cooked` |
-|| Cooked M. Meat | `cookedmonstermeat` |
-|| Cooked Mandrake | `cookedmandrake` |
-|| Cooked Meat | `cookedmeat` |
-|| Cooked Morsel | `cookedsmallmeat` |
-|| Corn | `corn` |
-|| Dark Petals | `petals_evil` |
+|![b&egg](http://img1.wikia.nocookie.net/__cb20121215143942/dont-starve-game/images/a/a6/Bacon_and_Eggs.png)| Bacon & Eggs | `baconeggs` |
+|![berries](http://img1.wikia.nocookie.net/__cb20140311161723/dont-starve-game/images/2/24/Berries.png)| Berries | `berries` |
+|![blue cap](http://img1.wikia.nocookie.net/__cb20130315205709/dont-starve-game/images/3/37/Blue_Cap.png)| Blue Cap | `blue_cap` |,
+|![cookedeggplant](http://img1.wikia.nocookie.net/__cb20121215235737/dont-starve-game/images/3/35/Braised_Eggplant.png)| Braised Eggplant | `eggplant_cooked` |
+|![](http://img2.wikia.nocookie.net/__cb20121216105851/dont-starve-game/images/9/92/Butter_Muffin.png)| Buttefly Muffin | `butterflymuffin` |
+|![](http://img1.wikia.nocookie.net/__cb20121215202033/dont-starve-game/images/1/19/Butterfly_Wings.png)| Buttefly Wings | `butterflywings` |
+|![](http://img1.wikia.nocookie.net/__cb20121215201639/dont-starve-game/images/f/f1/Butter.png)| Butter | `butter` |
+|![](http://img1.wikia.nocookie.net/__cb20130527182010/dont-starve-game/images/c/c3/Carrot.png)| Carrot | `carrot` |
+|![](http://img1.wikia.nocookie.net/__cb20121215232459/dont-starve-game/images/3/3e/Prepared_Dragon_Fruit.png)| Cooked Dragon Fruit | `dragonfruit_cooked` |
+|![](http://img2.wikia.nocookie.net/__cb20121215235352/dont-starve-game/images/a/a4/Extra_Smelly_Durian.png)| Cooked Durian | `durian_cooked` |
+|![](http://img4.wikia.nocookie.net/__cb20121216164119/dont-starve-game/images/f/f6/Cooked_Fish.png)| Cooked Fish | `fish_cooked` |
+|![](http://img2.wikia.nocookie.net/__cb20121216095503/dont-starve-game/images/f/f1/Cooked_Frog_Legs.png)| Cooked Froglegs | `froglegs_cooked` |
+|![](http://img2.wikia.nocookie.net/__cb20121216110609/dont-starve-game/images/0/0a/Cooked_Monster_Meat.png)| Cooked Monster Meat | `cookedmonstermeat` |
+|![](http://img2.wikia.nocookie.net/__cb20121215213753/dont-starve-game/images/3/3e/Cooked_Mandrake.png)| Cooked Mandrake | `cookedmandrake` |
+|![](http://img3.wikia.nocookie.net/__cb20121215213855/dont-starve-game/images/c/cd/Cooked_Meat.png)| Cooked Meat | `cookedmeat` |
+|![](http://img3.wikia.nocookie.net/__cb20121216161825/dont-starve-game/images/2/29/Cooked_Morsel.png)| Cooked Morsel | `cookedsmallmeat` |
+|![](http://img1.wikia.nocookie.net/__cb20121215214325/dont-starve-game/images/f/f8/Corn.png)| Corn | `corn` |
+|![](http://img2.wikia.nocookie.net/__cb20130314181500/dont-starve-game/images/4/4d/Dark_Petals.png)| Dark Petals | `petals_evil` |
 || Deadly Feast | `deadlyfeast` |
-|| Dragonfruit | `dragonfruit` |
-|| Dragonpie | `dragonpie` |
-|| Drumstick | `drumstick` |
-|| Durian | `durian` |
-|| Eggplant | `eggplant` |
-|| Fish | `fish` |
-|| Fish Sticks | `fishsticks` |
-|| Fish Tacos | `fishtacos` |
-|| Fried Drumstick | `drumstick_cooked` |
-|| Fried T. Egg | `tallbirdegg_cooked` |
-|| Frog Legs | `froglegs` |
-|| Froggle Bunwich | `frogglebunwich` |
-|| Fruit Medley | `fruitmedley` |
-|| Green Cap | `green_cap` |
-|| Honey | `honey` |
-|| Honey Ham | `honeyham` |
-|| Honey Nuggets | `honeynuggets` |
+|![](http://img1.wikia.nocookie.net/__cb20121215232310/dont-starve-game/images/2/29/Dragon_Fruit.png)| Dragonfruit | `dragonfruit` |
+|![](http://img1.wikia.nocookie.net/__cb20121215232541/dont-starve-game/images/2/2b/Dragonpie.png)| Dragonpie | `dragonpie` |
+|![](http://img4.wikia.nocookie.net/__cb20121215232637/dont-starve-game/images/d/dd/Drumstick.png)| Drumstick | `drumstick` |
+|![](http://img3.wikia.nocookie.net/__cb20121215235223/dont-starve-game/images/3/39/Durian.png)| Durian | `durian` |
+|![](http://img3.wikia.nocookie.net/__cb20121215235642/dont-starve-game/images/8/8f/Eggplant.png)| Eggplant | `eggplant` |
+|![](http://img2.wikia.nocookie.net/__cb20121216000645/dont-starve-game/images/f/fb/Fish.png)| Fish | `fish` |
+|![](http://img2.wikia.nocookie.net/__cb20121216000843/dont-starve-game/images/4/4d/Fishsticks.png)| Fish Sticks | `fishsticks` |
+|![](http://img3.wikia.nocookie.net/__cb20121216094542/dont-starve-game/images/a/af/Fish_Tacos.png)| Fish Tacos | `fishtacos` |
+|![](http://img2.wikia.nocookie.net/__cb20121215232821/dont-starve-game/images/d/d0/Fried_Drumstick.png)| Fried Drumstick | `drumstick_cooked` |
+|![](http://img1.wikia.nocookie.net/__cb20121216155155/dont-starve-game/images/8/8b/Fried_Tallbird_Egg.png)| Fried Tallbird Egg | `tallbirdegg_cooked` |
+|![](http://img3.wikia.nocookie.net/__cb20121216095344/dont-starve-game/images/5/52/Frog_Legs.png)| Frog Legs | `froglegs` |
+|![](http://img3.wikia.nocookie.net/__cb20121216094905/dont-starve-game/images/2/2b/Froggle_Bunwich.png)| Froggle Bunwich | `frogglebunwich` |
+|![](http://img3.wikia.nocookie.net/__cb20121216095533/dont-starve-game/images/3/34/Fruit_Medley.png)| Fruit Medley | `fruitmedley` |
+|![](http://img1.wikia.nocookie.net/__cb20130315205718/dont-starve-game/images/8/84/Green_Cap.png)| Green Cap | `green_cap` |
+|![](http://img4.wikia.nocookie.net/__cb20121216095608/dont-starve-game/images/c/c6/Honey.png)| Honey | `honey` |
+|![](http://img4.wikia.nocookie.net/__cb20121216095929/dont-starve-game/images/6/6b/Honey_Ham.png)| Honey Ham | `honeyham` |
+|![](http://img1.wikia.nocookie.net/__cb20130117000531/dont-starve-game/images/1/1b/Honey_Nuggets.png)| Honey Nuggets | `honeynuggets` |
 || Jam | `jammypreserves` |
 || K. Trunk Steak | `trunk_cooked` |
-|| Kabobs | `kabobs` |
-|| Mandrake | `mandrake` |
-|| Mandrake Soup | `mandrakesoup` |
-|| Meat | `meat` |
-|| Meatballs | `meatballs` |
-|| Meaty Stew | `bonestew` |
-|| Monster Lasagna | `monsterlasagna` |
-|| Monster Meat | `monstermeat` |
-|| Morsel | `smallmeat` |
+|![](http://img3.wikia.nocookie.net/__cb20121216101957/dont-starve-game/images/4/46/Kabobs.png)| Kabobs | `kabobs` |
+|![](http://img2.wikia.nocookie.net/__cb20121216102341/dont-starve-game/images/c/c3/Mandrake.png)| Mandrake | `mandrake` |
+|![](http://img1.wikia.nocookie.net/__cb20121216102448/dont-starve-game/images/e/e2/Mandrake_Soup.png)| Mandrake Soup | `mandrakesoup` |
+|![](http://img1.wikia.nocookie.net/__cb20121215214111/dont-starve-game/images/5/58/Meat.png)| Meat | `meat` |
+|![](http://img3.wikia.nocookie.net/__cb20130117000546/dont-starve-game/images/b/bf/Meatballs.png)| Meatballs | `meatballs` |
+|![](http://img4.wikia.nocookie.net/__cb20121215201357/dont-starve-game/images/d/d4/Meaty_Stew.png)| Meaty Stew | `bonestew` |
+|![](http://img3.wikia.nocookie.net/__cb20130130101155/dont-starve-game/images/f/f9/Monster_Lasagna.png)| Monster Lasagna | `monsterlasagna` |
+|![](http://img2.wikia.nocookie.net/__cb20121216110700/dont-starve-game/images/8/81/Monster_Meat.png)| Monster Meat | `monstermeat` |
+|![](http://img1.wikia.nocookie.net/__cb20121216154734/dont-starve-game/images/2/2e/Morsel.png)| Morsel | `smallmeat` |
 || Nightmare Lock | `maxwelllock` |
-|| Petals | `petals` |
-|| Pierogi | `perogies` |
-|| Pomegranate | `pomegranate` |
-|| Popcorn | `corn_cooked` |
-|| Pumpkin | `pumpkin` |
-|| Pumpkin Cookie | `pumpkincookie` |
-|| Ratatouille | `ratatouille` |
-|| Red Cap | `red_cap` |
-|| Roasted Berries | `berries_cooked` |
-|| Roasted Carrot | `carrot_cooked` |
-|| Rot | `spoiled_food` |
-|| Rotten Egg | `rottenegg` |
-|| Seeds | `seeds` |
+|![](http://img1.wikia.nocookie.net/__cb20121216131625/dont-starve-game/images/d/d8/Petals.png)| Petals | `petals` |
+|![](http://img4.wikia.nocookie.net/__cb20121216131539/dont-starve-game/images/9/91/Pierogi.png)| Pierogi | `perogies` |
+|![](http://img4.wikia.nocookie.net/__cb20121216154133/dont-starve-game/images/1/1b/Pomegranate.png)| Pomegranate | `pomegranate` |
+|![](http://img4.wikia.nocookie.net/__cb20121215214435/dont-starve-game/images/8/85/Popcorn.png)| Popcorn | `corn_cooked` |
+|![](http://img3.wikia.nocookie.net/__cb20121216154526/dont-starve-game/images/6/64/Pumpkin.png)| Pumpkin | `pumpkin` |
+|![](http://img4.wikia.nocookie.net/__cb20130422151715/dont-starve-game/images/0/07/Pumpkin_Cookie.png)| Pumpkin Cookie | `pumpkincookie` |
+|![](http://img4.wikia.nocookie.net/__cb20121216142031/dont-starve-game/images/b/b0/Ratatouille.png)| Ratatouille | `ratatouille` |
+|![](http://img1.wikia.nocookie.net/__cb20130315205658/dont-starve-game/images/0/0f/Red_Cap.png)| Red Cap | `red_cap` |
+|![](http://img3.wikia.nocookie.net/__cb20121215145255/dont-starve-game/images/c/c6/Roasted_Berries.png)| Roasted Berries | `berries_cooked` |
+|![](http://img1.wikia.nocookie.net/__cb20121215213333/dont-starve-game/images/b/bf/Roasted_Carrot.png)| Roasted Carrot | `carrot_cooked` |
+|![](http://img2.wikia.nocookie.net/__cb20130406105511/dont-starve-game/images/6/66/Rot.png)| Rot | `spoiled_food` |
+|![](http://img4.wikia.nocookie.net/__cb20130314124908/dont-starve-game/images/0/03/Rotten_Egg.png)| Rotten Egg | `rottenegg` |
+|![](http://img1.wikia.nocookie.net/__cb20121216124929/dont-starve-game/images/4/4b/Seeds.png)| Seeds | `seeds` |
 || Shadow Key | `maxwellkey` |
-|| Sliced Pomegranate | `pomegranate_cooked` |
-|| Stuffed Eggplant | `stuffedeggplant` |
-|| Taffy | `taffy` |
-|| Tallbird Egg | `tallbirdegg` |
-|| Toasted Seeds | `seeds_cooked` |
-|| Turkey Dinner | `turkeydinner` |
-|| Waffles | `waffles` |
-|| Wet Goop | `wetgoop` |
-|| carrot_seeds | `carrot_seeds` |
-|| durian_seeds | `durian_seeds` |
-|| eggplant_seeds | `eggplant_seeds` |
-|| pomegranate_seeds | `pomegranate_seeds` |
-|| pumpkin_seeds | `pumpkin_seeds` |
+|![](http://img3.wikia.nocookie.net/__cb20121216154439/dont-starve-game/images/a/a7/Sliced_Pomegranate.png)| Sliced Pomegranate | `pomegranate_cooked` |
+|![](http://img1.wikia.nocookie.net/__cb20121216154947/dont-starve-game/images/7/72/Stuffed_Eggplant.png)| Stuffed Eggplant | `stuffedeggplant` |
+|![](http://img1.wikia.nocookie.net/__cb20130316013808/dont-starve-game/images/d/dc/Taffy.png)| Taffy | `taffy` |
+|![](http://img4.wikia.nocookie.net/__cb20121216155027/dont-starve-game/images/5/53/Tallbird_Egg.png)| Tallbird Egg | `tallbirdegg` |
+|![](http://img4.wikia.nocookie.net/__cb20121216142844/dont-starve-game/images/d/d7/Toasted_Seeds.png)| Toasted Seeds | `seeds_cooked` |
+|![](http://img3.wikia.nocookie.net/__cb20121216162543/dont-starve-game/images/e/e6/Turkey_Dinner.png)| Turkey Dinner | `turkeydinner` |
+|![](http://img1.wikia.nocookie.net/__cb20121216162615/dont-starve-game/images/e/e8/Waffles.png)| Waffles | `waffles` |
+|![](http://img2.wikia.nocookie.net/__cb20121216162705/dont-starve-game/images/a/a8/Wet_Goop.png)| Wet Goop | `wetgoop` |
+|![](http://img1.wikia.nocookie.net/__cb20121216104012/dont-starve-game/images/1/1f/Carrot_Seeds.png)| carrot_seeds | `carrot_seeds` |
+|![](http://img3.wikia.nocookie.net/__cb20121216103951/dont-starve-game/images/1/13/Durian_Seeds.png)| durian_seeds | `durian_seeds` |
+|![](http://img1.wikia.nocookie.net/__cb20121216103956/dont-starve-game/images/f/f9/Eggplant_Seeds.png)| eggplant_seeds | `eggplant_seeds` |
+|![](http://img2.wikia.nocookie.net/__cb20121216103944/dont-starve-game/images/a/a2/Pomegranate_Seeds.png)| pomegranate_seeds | `pomegranate_seeds` |
+|![](http://img1.wikia.nocookie.net/__cb20121216103927/dont-starve-game/images/9/99/Pumpkin_Seeds.png)| pumpkin_seeds | `pumpkin_seeds` |
