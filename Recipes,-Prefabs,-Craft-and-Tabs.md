@@ -81,6 +81,6 @@ TECH.SCIENCE_ONE = Science Machine required ![science-machine](http://img1.wikia
 
 TECH.SCIENCE_TWO = Alchemy Engine required ![alchemy-machine](http://img3.wikia.nocookie.net/__cb20140414111513/dont-starve-game/images/thumb/7/7e/Alchemy_Engine.png/32px-Alchemy_Engine.png)
 
-TECH.MAGIC_ONE = Prestihatitator required ![prestihatitator](http://img3.wikia.nocookie.net/__cb20130717064848/dont-starve-game/images/thumb/0/09/Prestihatitator.png/32px-Prestihatitator.png)
+TECH.MAGIC_TWO = Prestihatitator required ![prestihatitator](http://img3.wikia.nocookie.net/__cb20130717064848/dont-starve-game/images/thumb/0/09/Prestihatitator.png/32px-Prestihatitator.png)
 
-TECH.MAGIC_TWO = Shadow Manipulator required ![Shadow-Manipulator](http://img1.wikia.nocookie.net/__cb20130410072030/dont-starve-game/images/thumb/d/de/Shadow_Manipulator.png/32px-Shadow_Manipulator.png)
+TECH.MAGIC_THREE = Shadow Manipulator required ![Shadow-Manipulator](http://img1.wikia.nocookie.net/__cb20130410072030/dont-starve-game/images/thumb/d/de/Shadow_Manipulator.png/32px-Shadow_Manipulator.png)
